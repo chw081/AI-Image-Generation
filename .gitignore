@@ -1,0 +1,61 @@
+# ── Dependencies ──────────────────────────────────────────────────────────────
+node_modules/
+
+# ── Environment & secrets ─────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Python virtual environments (if added later) ──────────────────────────────
+.venv/
+venv/
+env/
+.virtualenv/
+__pycache__/
+*.py[cod]
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+*.egg-info/
+.eggs/
+
+# ── Build output ──────────────────────────────────────────────────────────────
+dist/
+dist-ssr/
+build/
+
+# ── Local generated artifacts (root-level only) ───────────────────────────────
+# Note: does NOT ignore server/mongodb/models/ (Mongoose schemas)
+/outputs/*
+!/outputs/.gitkeep
+/uploads/*
+!/uploads/.gitkeep
+/models/*
+!/models/.gitkeep
+
+# ── Caches & logs ─────────────────────────────────────────────────────────────
+cache/
+.cache/
+*.cache
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ── OS & editor ───────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ── Local overrides ─────────────────────────────────────────────────────────────
+*.local
